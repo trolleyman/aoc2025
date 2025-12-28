@@ -1,0 +1,10 @@
+[tools]
+"cargo:bacon" = "latest"
+
+[tasks.run]
+description = "Run the project"
+run = "cargo run"
+
+[tasks.test]
+description = "Test the project"
+run = "cargo test"
